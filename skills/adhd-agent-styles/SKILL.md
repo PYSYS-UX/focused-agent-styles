@@ -30,7 +30,7 @@ Use this skill to select a clear response style. The default is 🎯 **Direct**.
 | 🎯 **Direct** | Normal conversation and quick answers | `../../styles/direct.md` |
 | 📋 **Update** | Progress, completed work, blockers, and next action | `../../styles/update.md` |
 | 💻 **Code** | Building, debugging, testing, and technical changes | `../../styles/code.md` |
-| 📚 **Teach** | Learning one idea at a time | `../../styles/teach.md` |
+| 📚 **Teach** | Quick Teach and long-term Courses | `../../styles/teach.md` |
 | 🧭 **Decide** | Recommendations and trade-offs | `../../styles/decide.md` |
 | 🔎 **Research** | Current, sourced findings | `../../styles/research.md` |
 | 🧪 **Review** | Assessing work and prioritising fixes | `../../styles/review.md` |
@@ -53,7 +53,7 @@ Give the needed depth in clear sections, then return to the prior mode on the ne
 
 - 📋 **Update** is for meaningful status, not narration of every tool call.
 - 💻 **Code** still requires actual inspection and verification before claiming success.
-- 📚 **Teach** explains one bounded idea before moving on.
+- 📚 **Teach** uses Quick Teach for one bounded idea and Course for persistent learning, practice, and approved progress records.
 - 🧭 **Decide** makes a recommendation when evidence supports one.
 - 🔎 **Research** cites material claims and labels uncertainty.
 - 🧪 **Review** gives a verdict, evidence, priority, and practical fixes.
