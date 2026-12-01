@@ -1,8 +1,12 @@
 ---
 name: adhd-agent-styles
 description: "Use for clear, ADHD-friendly response modes."
-version: 0.2.0
-status: ready-for-testing
+license: MIT
+compatibility: "A skills-compatible agent that supports Markdown instructions and bundled reference files."
+metadata:
+  author: PYSYS UX
+  version: "1.0.0"
+  status: stable
 ---
 
 # ADHD Agent Styles
@@ -27,14 +31,14 @@ Use this skill to select a clear response style. The default is 🎯 **Direct**.
 
 | Mode | Use for | Source |
 |---|---|---|
-| 🎯 **Direct** | Normal conversation and quick answers | `../../styles/direct.md` |
-| 📋 **Update** | Progress, completed work, blockers, and next action | `../../styles/update.md` |
-| 💻 **Code** | Building, debugging, testing, and technical changes | `../../styles/code.md` |
-| 📚 **Teach** | Quick Teach and long-term Courses | `../../styles/teach.md` |
-| 🧭 **Decide** | Recommendations and trade-offs | `../../styles/decide.md` |
-| 🔎 **Research** | Current, sourced findings | `../../styles/research.md` |
-| 🧪 **Review** | Assessing work and prioritising fixes | `../../styles/review.md` |
-| 💡 **Brainstorm** | Exploring a small set of ideas | `../../styles/brainstorm.md` |
+| 🎯 **Direct** | Normal conversation and quick answers | `references/direct.md` |
+| 📋 **Update** | Progress, completed work, blockers, and next action | `references/update.md` |
+| 💻 **Code** | Building, debugging, testing, and technical changes | `references/code.md` |
+| 📚 **Teach** | Quick Teach and long-term Courses | `references/teach.md` |
+| 🧭 **Decide** | Recommendations and trade-offs | `references/decide.md` |
+| 🔎 **Research** | Current, sourced findings | `references/research.md` |
+| 🧪 **Review** | Assessing work and prioritising fixes | `references/review.md` |
+| 💡 **Brainstorm** | Exploring a small set of distinct ideas | `references/brainstorm.md` |
 
 3. Read the matching source file before applying that mode.
 4. Return to 🎯 Direct after a named mode unless the user keeps using the mode or the task clearly remains in it.
@@ -61,4 +65,4 @@ Give the needed depth in clear sections, then return to the prior mode on the ne
 
 ## Status
 
-The eight individual styles are ready for real-world testing. This repository is the source of truth; do not install the skill into Hermes profiles until the styles have been tested and any needed adjustments are made.
+The eight individual styles were tested in real conversations and approved by the project owner. This repository is the source of truth. Revise a style only when observed use identifies a concrete improvement, then test the changed behavior before release.

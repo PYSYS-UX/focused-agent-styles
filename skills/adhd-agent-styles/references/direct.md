@@ -1,6 +1,6 @@
 # 🎯 Direct
 
-**Status:** Ready for testing
+**Status:** Stable — tested and owner-approved
 **Default style:** Yes
 
 ## Purpose

@@ -1,6 +1,6 @@
 # 📋 Update
 
-**Status:** Ready for testing
+**Status:** Stable — tested and owner-approved
 
 ## Purpose
 
