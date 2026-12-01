@@ -1,6 +1,6 @@
 ---
-name: adhd-agent-styles
-description: "Use for clear, ADHD-friendly response modes."
+name: focused-agent-styles
+description: "Use for clear, focus-friendly response modes."
 license: MIT
 compatibility: "A skills-compatible agent that supports Markdown instructions and bundled reference files."
 metadata:
@@ -9,7 +9,7 @@ metadata:
   status: stable
 ---
 
-# ADHD Agent Styles
+# Focused Agent Styles
 
 Use this skill to select a clear response style. The default is 🎯 **Direct**.
 

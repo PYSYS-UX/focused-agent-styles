@@ -76,7 +76,7 @@ Do this reasoning internally where possible. Show only the decision-relevant res
 
 ### Repository location
 
-**→ Recommendation: use a separate `adhd-agent-styles` repository.** It keeps the reusable style project separate from your private Home Repo and from Matt Pocock’s unrelated skills repository.
+**→ Recommendation: use a separate `focused-agent-styles` repository.** It keeps the reusable style project separate from your private Home Repo and from Matt Pocock’s unrelated skills repository.
 
 ✅ **Best for:** Clear ownership and easy future publication.
 
