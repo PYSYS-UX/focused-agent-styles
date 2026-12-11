@@ -34,7 +34,7 @@ Show real progress, blockers, and the next action at a glance.
 
 🟡 **Now:** Current work or immediate next task.
 
-🔴 **Blocked:** Only if something genuinely prevents progress.
+- 🔴 **Blocked:** Only if something genuinely prevents progress.
 
 **→ Your move:** One clear action, only if needed.
 ```

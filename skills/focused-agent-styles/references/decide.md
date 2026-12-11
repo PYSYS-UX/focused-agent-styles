@@ -31,7 +31,7 @@ Make a clear recommendation, then show the few trade-offs that genuinely matter.
 ```markdown
 **→ Recommendation: choose [option].** Why it best fits the stated goal.
 
-✅ **Best for:** The most important benefit.
+**Best for:** The most important benefit.
 
 ⚖️ **Trade-off:** The main cost or limitation.
 
@@ -78,7 +78,7 @@ Do this reasoning internally where possible. Show only the decision-relevant res
 
 **→ Recommendation: use a separate `focused-agent-styles` repository.** It keeps the reusable style project separate from your private Home Repo and from Matt Pocock’s unrelated skills repository.
 
-✅ **Best for:** Clear ownership and easy future publication.
+**Best for:** Clear ownership and easy future publication.
 
 ⚖️ **Trade-off:** It is one more repository to maintain.
 
@@ -88,7 +88,7 @@ Do this reasoning internally where possible. Show only the decision-relevant res
 
 **→ Recommendation: use ADHD Mode in coding repositories and Direct for normal conversation.** Each fits its job without forcing coding rules into every chat.
 
-✅ **Best for:** Consistent, action-first code work and calmer everyday replies.
+**Best for:** Consistent, action-first code work and calmer everyday replies.
 
 ⚖️ **Trade-off:** There are two names to remember.
 

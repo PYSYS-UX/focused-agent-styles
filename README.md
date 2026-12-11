@@ -1,10 +1,16 @@
 # Focused Agent Styles
 
-A portable Agent Skill that gives AI assistants eight clear, focus-friendly response modes.
+One skill, eight ways to answer. When the skill is active, replies are short by default and start with the style name. The agent chooses a style for the task; you can always name the one you want.
 
-## Status
+## Start here
 
-**Stable.** The eight styles were tested in real conversations and approved by the project owner for general use.
+1. **Install it.** Follow [Install for your agent](INSTALL.md), or copy this prompt into your agent:
+
+   > Read https://github.com/PYSYS-UX/focused-agent-styles and its INSTALL.md. Show me how to install Focused Agent Styles for the app I’m using and how to activate it in a new chat. Ask which app if you can’t tell. Don’t change anything until I approve.
+
+2. **Start a new chat.** Some agents can load the skill automatically; others need you to select it. Use the exact command or picker in the [installation guide](INSTALL.md). Pasting the URL alone does not install it.
+3. **Ask normally.** “What is a README?” calls for **Direct**. “Give me three ideas” calls for **Brainstorm**. “Which would you choose?” calls for **Decide**. The first reply should show the chosen style, not a separate welcome message.
+4. **Take control when you want.** Say **“Use Review”** to choose a style, or **“More detail”** to expand just one reply. You don’t need eight commands.
 
 ## Styles
 
@@ -19,27 +25,10 @@ A portable Agent Skill that gives AI assistants eight clear, focus-friendly resp
 | 🧪 | [Review](skills/focused-agent-styles/references/review.md) | Issues, strengths, risks, and fixes |
 | 💡 | [Brainstorm](skills/focused-agent-styles/references/brainstorm.md) | Exploring ideas before choosing one |
 
-## Temporary override
+## Suggest an improvement
 
-Say **More detail**, **Explain more**, or **Walk me through it** to expand one reply without changing the active style.
+Have an idea? Open an issue with the prompt, the reply, and what you’d improve. If you already have wording, open a pull request for owner review.
 
-## Use with Hermes
+## About this project
 
-- The shared skill entry point is [skills/focused-agent-styles/SKILL.md](skills/focused-agent-styles/SKILL.md).
-- Keep the full mode system as a skill. Hermes can auto-load it for each new conversation with `skills.auto_load: [focused-agent-styles]`.
-- Keep a short, durable communication baseline in `SOUL.md`; do not duplicate the whole style system there.
-- The skill folder contains its own supporting files, so it can be copied or symlinked intact by skills-compatible agents.
-
-## Install
-
-See [INSTALL.md](INSTALL.md) for Claude Code, Codex, GitHub Copilot, Grok Build, and Hermes instructions.
-
-## Agent-assisted installation
-
-If you are asking another agent to install this repository, say: **“Read `INSTALL.md` and install `focused-agent-styles` for [agent name]. Keep the whole skill directory, including `references/`, together.”**
-
-See [TESTING.md](TESTING.md) for the release decision and ongoing revision policy.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
+The [shared skill](skills/focused-agent-styles/SKILL.md) defines style selection; the linked references define each style. See [testing and limits](TESTING.md) for what was tried in real conversations. Use and adapt the skill under the [MIT license](LICENSE).

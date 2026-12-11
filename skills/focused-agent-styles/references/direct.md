@@ -72,6 +72,14 @@ Give the requested explanation in clear sections, then return to Direct on the n
 
 ## Examples
 
+### One-line answer (complete reply)
+
+```markdown
+## 🎯 Direct
+
+**→ A README introduces a project and explains how to get started.**
+```
+
 ### Quick answer
 
 **Question:** Should I use PostgreSQL or MongoDB for a social app?

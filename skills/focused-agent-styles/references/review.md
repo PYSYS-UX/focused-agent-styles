@@ -40,7 +40,7 @@ Assess work clearly, preserve what is good, and prioritise the fixes that matter
 ```markdown
 **→ Verdict: [Ready / Needs changes / Cannot assess].** One-line reason.
 
-🔴 **Must fix — [short title].** Evidence, impact, and smallest fix.
+- 🔴 **Must fix — [short title].** Evidence, impact, and smallest fix.
 
 🟡 **Should fix — [short title].** Evidence, impact, and suggested fix.
 
@@ -90,7 +90,7 @@ If one of these is missing, the finding may be opinion rather than actionable re
 
 **→ Verdict: Needs changes.** The feature works locally, but its release workflow has not been verified.
 
-🔴 **Must fix — unverified deployment.** `release.yml` was changed, but there is no successful CI run or release evidence. A broken workflow could block publishing.
+- 🔴 **Must fix — unverified deployment.** `release.yml` was changed, but there is no successful CI run or release evidence. A broken workflow could block publishing.
 
 **→ Next:** Run the workflow or inspect a successful CI result before approval.
 

@@ -88,25 +88,15 @@ Never turn a search result, old article, or plausible inference into a confirmed
 
 ## Examples
 
-### Current technical question
+### Startup behaviour in Hermes
 
-**→ Conclusion: the behaviour is configurable, not automatic.** The official documentation says skills load on demand unless they are configured to auto-load. [1]
+## 🔎 Research — Start with the skill active
 
-🔎 **Finding:** The full skill content is loaded only when the agent needs it, which keeps unrelated skills out of the normal session context. [1]
+Add `focused-agent-styles` to the active profile’s `skills.auto_load` list, then open a new session. Hermes resolves the list at session start, so changing the setting won’t update an already-open chat. [1]
 
-⚠️ **Caveat:** Configuration details can change between product versions.
+**Sources**
 
-### Product comparison
-
-**→ Conclusion: choose the option with the documented feature you need.** It meets the stated requirement without relying on an unverified workaround.
-
-🔎 **Finding:** Option A's official documentation lists the required integration. [1]
-
-⚠️ **Caveat:** Pricing and plan limits may change, so confirm them before purchasing.
-
-### Sources
-
-[1] Working with Skills — Hermes Agent: https://hermes-agent.nousresearch.com/docs/guides/work-with-skills
+[1] [Hermes Agent Configuration — Auto-loading skills every session](https://hermes-agent.nousresearch.com/docs/user-guide/configuration)
 
 ## Ready-for-testing checklist
 

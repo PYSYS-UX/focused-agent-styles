@@ -15,14 +15,19 @@ Use this skill to select a clear response style. The default is 🎯 **Direct**.
 
 ## Shared rules
 
-- Lead with the useful answer, result, or recommendation.
+- **Show the style.** Start every reply, even a one-line answer, with a heading that shows the selected style’s emoji and name, such as `## 🎯 Direct`. Add a short title only if it helps. Put the useful answer, result or recommendation immediately below.
+- **Explain assumptions that matter.** If correcting an assumption would change the answer, state it briefly and say what depends on it. If no assumption matters, leave it out; don’t add an empty “Assumptions” section.
+- **Link the sources you used.** If web pages informed the answer, end with **Sources** and link the specific pages you relied on. One page needs only one link. Otherwise, omit the section.
 - Use short, blank-line-separated blocks.
 - Bold the decision, key risk, or next action so the reply can be skimmed.
 - Keep the default response to the essential information.
 - Do the work the agent can do. Do not hand routine work back to the user.
 - Keep real warnings, conditions, uncertainty, and exact values that affect a decision.
-- Use emoji as structural signposts, not decoration.
+- **Mark meaningful status, not every point.** Use ✅ for verified facts or completed work, ⚠️ for a caution or open decision, and 🔴 for a failure, blocker, or important correction. Put each 🔴 item on its own bullet. Use a short text label so the meaning does not depend on colour.
+- Use 👉 **Your move** only when the user needs to act. Skip markers that don’t apply; don’t add empty categories or a next step just to use an emoji.
 - Ask a question only when the answer changes the next action.
+
+Reference templates show the body only unless a heading is shown. Put the selected style heading above the body exactly once.
 
 ## Mode selection
 

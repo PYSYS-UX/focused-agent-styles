@@ -65,7 +65,7 @@ Use 📋 Update only at meaningful checkpoints. Do not narrate every command, fi
 ```markdown
 **→ Blocked: [specific dependency].** What prevented progress.
 
-🔴 **Need:** One decision, credential, or external action.
+- 🔴 **Need:** One decision, credential, or external action.
 ```
 
 ## Code and technical detail
