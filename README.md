@@ -1,16 +1,18 @@
 # Focused Agent Styles
 
-One skill, eight ways to answer. When the skill is active, replies are short by default and start with the style name. The agent chooses a style for the task; you can always name the one you want.
+**Focused Agent Styles** is one skill with eight ways to answer. Each style fits a task: **🎯 Direct** gives a quick answer, **🧪 Review** puts the biggest issues first, and **📚 Teach** explains one idea at a time. Direct is the default for everyday questions. The agent picks a style for the task unless you name one.
 
-## Start here
+**Why it helps:** Find the answer, the important caveat, or the next action without reading a wall of text.
 
-1. **Install it.** Follow [Install for your agent](INSTALL.md), or copy this prompt into your agent:
+**How replies look:**
 
-   > Read https://github.com/PYSYS-UX/focused-agent-styles and its INSTALL.md. Show me how to install Focused Agent Styles for the app I’m using and how to activate it in a new chat. Ask which app if you can’t tell. Don’t change anything until I approve.
+- Start with the style name and emoji, then give the answer.
+- Separate short blocks with blank lines. Use bullets for separate points and numbers for steps.
+- Bold what matters. Pair status emojis with text labels, and explain an assumption only if it changes the answer.
 
-2. **Start a new chat.** Some agents can load the skill automatically; others need you to select it. Use the exact command or picker in the [installation guide](INSTALL.md). Pasting the URL alone does not install it.
-3. **Ask normally.** “What is a README?” calls for **Direct**. “Give me three ideas” calls for **Brainstorm**. “Which would you choose?” calls for **Decide**. The first reply should show the chosen style, not a separate welcome message.
-4. **Take control when you want.** Say **“Use Review”** to choose a style, or **“More detail”** to expand just one reply. You don’t need eight commands.
+[Install for your app](INSTALL.md) · [Set up ChatGPT for Excel](INSTALL.md#chatgpt-for-excel) · [See all eight styles](#styles)
+
+Once the skill is active, ask normally, say **“Use Review”** to pick a style, or say **“More detail”** for one longer reply.
 
 ## Styles
 

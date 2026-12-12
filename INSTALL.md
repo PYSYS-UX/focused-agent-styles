@@ -25,9 +25,21 @@ Inside the repo, open `skills/`. The **`focused-agent-styles/` folder inside it*
 | App | Install and use |
 |---|---|
 | [Claude chat](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | ZIP the **skill folder itself**. Upload and enable it in **Customize → Skills**. Code execution and workspace permission are required. Ask “Use my Focused Agent Styles skill.” |
-| [ChatGPT](https://help.openai.com/en/articles/20001066) | In an eligible Business, Enterprise, Healthcare or Edu workspace, use **Plugins → Skills → Add → Upload from your computer** and follow the uploader. For an existing shared skill, choose **Install**. Type `@` and select it. If the menu is missing, check workspace access. |
+| [ChatGPT on the web](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | In an eligible Business, Enterprise, Healthcare or Edu workspace, use **Plugins → Skills → Add → Upload from your computer** and follow the uploader. For an existing shared skill, choose **Install**. Type `@` and select it. If the menu is missing, check workspace access. For the Excel add-in, see [ChatGPT for Excel](#chatgpt-for-excel). |
 | [Microsoft 365 Copilot Chat](https://learn.microsoft.com/en-us/plugins/build-copilot-chat-skills) | In an eligible Premium workspace, choose **Agents → More agents → Add → Upload skill**. ZIP the **contents** of the skill folder: `SKILL.md` at the ZIP root, beside `references/`. Select it under **Agents & Skills**, or enable automatic use. Not a Basic feature. |
 | [Consumer Grok](https://docs.x.ai/grok/overview) or [personal Microsoft Copilot chat](https://support.microsoft.com/en-us/microsoft-365-copilot/cowork-manage-tasks-schedule-prompts) | Persistent installation in ordinary consumer chat was **not verified**. For one conversation, attach `SKILL.md` and the relevant style reference and ask the agent to follow them. This is not an installation. |
+
+### ChatGPT for Excel
+
+This assumes you already use OpenAI’s [ChatGPT add-in for Excel](https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets). Access to the add-in does not guarantee permission to upload custom skills.
+
+1. **Get the skill.** On GitHub, choose **Code → Download ZIP** and extract it. Use `skills/focused-agent-styles/`, keeping `SKILL.md` and `references/` together. Don’t upload the whole repository.
+2. **Upload on the web.** In the ChatGPT workspace you use for Excel, go to **Plugins → Skills → Add → Upload from your computer** and follow the uploader. If **Add** is missing, check [workspace eligibility and upload permissions](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+3. **Select it in Excel.** In a new Excel sidebar chat, open **+ → Skills** and select **Focused Agent Styles** if it appears. You can also invoke it with `@` if it’s available. Ask **“What is a README? Don’t change the workbook.”** to check for the **🎯 Direct** heading. The heading checks the response format; it does not prove the skill loaded.
+
+**Not yet verified:** The file or archive format accepted by the ChatGPT uploader, and whether this custom skill appears in Excel after a web upload. See [testing scope](TESTING.md#chatgpt-for-excel-smoke-test).
+
+**Try a read-only review:** “Use 🧪 Review. Review the active sheet for unclear labels, inconsistent formatting, and possible formula issues. Cite the cells or ranges, put the most important fixes first, and don’t change the workbook.”
 
 ## 3. Use it in a conversation
 
